@@ -5,10 +5,18 @@ module.exports = (sequelize) => {
   "Localidade",
   {
    codigo_postal: {
-    type: DataTypes.STRING(45),
+    type: DataTypes.STRING(8),
     primaryKey: true,
    },
    concelho: {
+    type: DataTypes.STRING(45),
+    allowNull: false,
+   },
+   distrito: {
+    type: DataTypes.STRING(45),
+    allowNull: false,
+   },
+   freguesia: {
     type: DataTypes.STRING(45),
     allowNull: false,
    },
@@ -21,14 +29,14 @@ module.exports = (sequelize) => {
     allowNull: false,
    },
    n_porta: {
-    type: DataTypes.STRING(45),
+    type: DataTypes.STRING(5),
     allowNull: false,
    },
   },
   {
    tableName: "localidade",
    timestamps: false,
-  }
+  },
  );
 
  Localidade.associate = (models) => {

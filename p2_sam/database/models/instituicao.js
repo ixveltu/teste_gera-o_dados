@@ -5,7 +5,7 @@ module.exports = (sequelize) => {
   "instituicao",
   {
    nif_nipc: {
-    type: DataTypes.STRING(20),
+    type: DataTypes.STRING(9),
     primaryKey: true,
    },
    geo_latitude: {
@@ -16,7 +16,7 @@ module.exports = (sequelize) => {
     type: DataTypes.DECIMAL(11, 8),
     allowNull: false,
    },
-   url_certidao_estatuto: {
+   url_comprovativo_estatuto: {
     type: DataTypes.TEXT,
     allowNull: false,
    },
